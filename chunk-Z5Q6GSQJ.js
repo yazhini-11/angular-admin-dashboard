@@ -1,0 +1,1 @@
+import{O as o,fa as n}from"./chunk-DWBWMWUS.js";var r=class e{role=n(null);isAdmin(){return this.role()==="Admin"}static \u0275fac=function(t){return new(t||e)};static \u0275prov=o({token:e,factory:e.\u0275fac,providedIn:"root"})};export{r as a};
